@@ -1,38 +1,24 @@
-<h1 align="center">Hi there 👋, I'm Abraham</h1>
-<h3 align="center">Aspiring Software Developer | Java Enthusiast</h3>
+<h1 align="center">Hi, I'm Abraham 👋</h1>
+<h3 align="center">Building with AI responsibly: trust, safety and sustainable use</h3>
 
----
-
-### 🚀 About Me 
-- 🌱 I’m learning **Java, MySQL, and application development**.  
-- 🎯 My goal is to build efficient, real-world applications and grow as a developer.  
-
----
-
-### 🧠 Languages and Tools
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="45" height="45" alt="IntelliJ IDEA"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
+<p align="center">
+Self taught developer in Brooklyn, NY. I try to work with AI the way Anthropic's 4Ds describe it:<br/>
+<b>Delegation</b>, <b>Description</b>, <b>Discernment</b> and <b>Diligence</b>.
 </p>
+
+---
+
+### 🔭 What I'm Working On
+**[Cartridge API](https://github.com/abraham-mendez-code/cartridge-api)**: an ecommerce backend (Spring Boot, MySQL, JWT) that I'm hardening step by step.
+- 🧪 Real automated tests for every part of the data layer
+- 🔐 Security work: secrets out of the repo, safer registration, input validation, login rate limiting, and a short threat model
+
+Follow along on the [project board](https://github.com/users/abraham-mendez-code/projects/7).
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abraham-mendez-code&layout=compact&theme=tokyonight" alt="Top languages"/>
+  <a href="https://www.linkedin.com/in/abraham-mendez-n">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
 </p>
-
----
-
-### 👀 Profile Views
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abraham-mendez-code&color=blue" alt="Profile views"/>
-</p>
-
----
-
-⭐️ *Thanks for visiting my profile! Feel free to check out my repositories and projects.*
