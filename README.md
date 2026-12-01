@@ -1,19 +1,21 @@
 <h1 align="center">Hi, I'm Abraham 👋</h1>
-<h3 align="center">Building with AI responsibly: trust, safety and sustainable use</h3>
+<h3 align="center">Software Developer | AI Safety, Security & Responsible Technology</h3>
 
 <p align="center">
-Self taught developer in Brooklyn, NY. I try to work with AI the way Anthropic's 4Ds describe it:<br/>
-<b>Delegation</b>, <b>Description</b>, <b>Discernment</b> and <b>Diligence</b>.
+  Early-career developer interested in AI safety, security, and responsible technology. I enjoy building useful software, automating workflows, and exploring more reliable ways to use AI.
 </p>
 
 ---
 
 ### 🔭 What I'm Working On
-**[Cartridge API](https://github.com/abraham-mendez-code/cartridge-api)**: an ecommerce backend (Spring Boot, MySQL, JWT) that I'm hardening step by step.
-- 🧪 Real automated tests for every part of the data layer
-- 🔐 Security work: secrets out of the repo, safer registration, input validation, login rate limiting, and a short threat model
 
-Follow along on the [project board](https://github.com/users/abraham-mendez-code/projects/7).
+**[Cartridge API](https://github.com/abraham-mendez-code/cartridge-api)** — An e-commerce backend built with Spring Boot, MySQL, and JWT, focused on security, reliability, and maintainability.
+
+- 🧪 Writing automated tests for the data layer
+- 🔐 Hardening security through secret management, input validation, safer registration, and login rate limiting
+- 📝 Developing a threat model to identify risks and improve security
+
+Follow along on my [project board](https://github.com/users/abraham-mendez-code/projects/7).
 
 ---
 
